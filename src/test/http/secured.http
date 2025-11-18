@@ -1,13 +1,72 @@
-### GET ALL STUDENTS
-GET http://localhost:8080/api/v1/students
+### HELLO ADMIN
+GET http://localhost:8080/api/v1/students/hello/admin
+Authorization: Basic YWRtaW46cGFzcw==
+Accept: application/json
+
+###
+
+### HELLO TEACHER
+GET http://localhost:8080/api/v1/students/hello/teacher
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### HELLO STUDENT
+GET http://localhost:8080/api/v1/students/hello/student
+Authorization: Basic student student1
+Accept: application/json
+
+###
+
+### GET ONLY MALE
+GET http://localhost:8080/api/v1/students/gender/Male
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### GET ONLY FEMALE
+GET http://localhost:8080/api/v1/students/gender/Female
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### GET TIME
+GET http://localhost:8080/api/v1/students/time
 Authorization: Basic admin pass
 Accept: application/json
 
 ###
 
-### GET ONE STUDENT
-GET http://localhost:8080/api/v1/students/1
+### COUNT MALE
+GET http://localhost:8080/api/v1/students/count/gender/Male
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### COUNT FEMALE
+GET http://localhost:8080/api/v1/students/count/gender/Female
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### STUDENT NAMES
+GET http://localhost:8080/api/v1/students/names
+Authorization: Basic teacher teacher2
+Accept: application/json
+
+###
+
+### SORTED BY NAME
+GET http://localhost:8080/api/v1/students/sorted
 Authorization: Basic admin pass
 Accept: application/json
 
 ###
+
+
+

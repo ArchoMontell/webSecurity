@@ -12,6 +12,7 @@ import jakarta.annotation.PostConstruct;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.Comparator;
 import java.util.List;
 
 @Service
@@ -48,5 +49,25 @@ public class StudentService {
 
     public Student update(Student student) {
         return repository.save(student);
+    }
+
+    public List<Student> getByGender(String gender) {
+        return repository.findByGender(gender);
+    }
+
+    public long countByGender(String gender) {
+        return repository.countByGender(gender);
+    }
+
+    public List<String> getAllNames() {
+        return repository.findAll().stream()
+                .map(Student::getName)
+                .toList();
+    }
+
+    public List<Student> getAllSortedByName() {
+        return repository.findAll().stream()
+                .sorted(Comparator.comparing(Student::getName))
+                .toList();
     }
 }

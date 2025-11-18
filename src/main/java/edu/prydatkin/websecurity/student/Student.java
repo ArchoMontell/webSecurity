@@ -11,6 +11,9 @@ package edu.prydatkin.websecurity.student;
 import lombok.*;
 import org.springframework.data.annotation.Id;
 
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
 @Data
 @Getter
 @Setter

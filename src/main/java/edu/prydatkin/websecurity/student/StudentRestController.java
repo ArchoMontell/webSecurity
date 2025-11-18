@@ -45,5 +45,42 @@ public class StudentRestController {
         return service.update(student);
     }
 
+    @GetMapping("/hello/admin")
+    public String helloAdmin() { return "Hello Admin!"; }
+
+    @GetMapping("/hello/student")
+    public String helloStudent() {
+        return "Hello Student!";
+    }
+
+    @GetMapping("/hello/teacher")
+    public String helloTeacher() {
+        return "Hello Teacher!";
+    }
+
+    @GetMapping("/gender/{gender}")
+    public List<Student> getByGender(@PathVariable String gender) {
+        return service.getByGender(gender);
+    }
+
+    @GetMapping("/time")
+    public String getServerTime() {
+        return java.time.LocalDateTime.now().toString();
+    }
+
+    @GetMapping("/count/gender/{gender}")
+    public long countByGender(@PathVariable String gender) {
+        return service.countByGender(gender);
+    }
+
+    @GetMapping("/names")
+    public List<String> getAllNames() {
+        return service.getAllNames();
+    }
+
+    @GetMapping("/sorted")
+    public List<Student> getAllSortedByName() {
+        return service.getAllSortedByName();
+    }
 }
 
