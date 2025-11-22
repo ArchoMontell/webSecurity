@@ -10,7 +10,9 @@ package edu.prydatkin.websecurity.student;
 
 import lombok.*;
 import org.springframework.data.annotation.Id;
+import org.springframework.data.domain.Auditable;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
@@ -21,7 +23,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @Builder
 @ToString
-public class Student {
+public class Student extends AuditMetaData {
 
     @Id
     private String id;
