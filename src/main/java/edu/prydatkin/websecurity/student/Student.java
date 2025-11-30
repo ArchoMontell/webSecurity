@@ -11,6 +11,7 @@ package edu.prydatkin.websecurity.student;
 import lombok.*;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.domain.Auditable;
+import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.io.Serializable;
 import java.time.LocalDate;
@@ -23,6 +24,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @Builder
 @ToString
+@Document
 public class Student extends AuditMetaData {
 
     @Id

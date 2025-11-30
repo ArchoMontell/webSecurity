@@ -23,4 +23,6 @@ public class AuditionConfig {
     public AuditorAware<String> auditorAware() {
         return new AuditorAwareImpl();
     }
+
+
 }
